@@ -1,0 +1,1 @@
+docker run -d -p 8091:8091 --name llmpp-container -v C:/Users/prestige/Desktop/LookPlanGraph/Code/baselines/llmpp/llm-pddl:/llm-pddl llmpp-server

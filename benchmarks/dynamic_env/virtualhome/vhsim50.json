@@ -1,0 +1,1277 @@
+[
+  {
+    "id": 0,
+    "old_id": 3,
+    "name": "Heat pie in microwave.",
+    "task": "Put pie from kitchen in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "pie",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "bench",
+      2
+    ],
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 0
+  },
+  {
+    "id": 1,
+    "old_id": 6,
+    "name": "Put poundcake in fridge.",
+    "task": "Put poundcake from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "bench",
+      2
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 1
+  },
+  {
+    "id": 2,
+    "old_id": 8,
+    "name": "Heat poundcake in microwave.",
+    "task": "Put poundcake from kitchen in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "bench",
+      2
+    ],
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 1
+  },
+  {
+    "id": 3,
+    "old_id": 11,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": [
+      "bench",
+      2
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 1
+  },
+  {
+    "id": 4,
+    "old_id": 12,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": [
+      "bench",
+      2
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 1
+  },
+  {
+    "id": 5,
+    "old_id": 13,
+    "name": "Put poundcake in fridge.",
+    "task": "Put poundcake from bedroom into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "desk",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      2
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 2
+  },
+  {
+    "id": 6,
+    "old_id": 17,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      1
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 2
+  },
+  {
+    "id": 7,
+    "old_id": 18,
+    "name": "Wash waterglass in dishwasher.",
+    "task": "Put waterglass from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "waterglass",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      1
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 2
+  },
+  {
+    "id": 8,
+    "old_id": 24,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      4
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 3
+  },
+  {
+    "id": 9,
+    "old_id": 25,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      4
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 3
+  },
+  {
+    "id": 10,
+    "old_id": 26,
+    "name": "Put pie in fridge.",
+    "task": "Put pie from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "pie",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      5
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 4
+  },
+  {
+    "id": 11,
+    "old_id": 28,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from livingroom in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "desk",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      1
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 4
+  },
+  {
+    "id": 12,
+    "old_id": 30,
+    "name": "Put poundcake in fridge.",
+    "task": "Put poundcake from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      2
+    ],
+    "goal_container": [
+      "fridge",
+      2
+    ],
+    "scene_id": 6
+  },
+  {
+    "id": 13,
+    "old_id": 34,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      2
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 6
+  },
+  {
+    "id": 14,
+    "old_id": 36,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      2
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 6
+  },
+  {
+    "id": 15,
+    "old_id": 37,
+    "name": "Put bananas in fridge.",
+    "task": "Put bananas from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "bananas",
+      1
+    ],
+    "object_location": [
+      "bookshelf",
+      2
+    ],
+    "fake_location": [
+      "chair",
+      5
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 7
+  },
+  {
+    "id": 16,
+    "old_id": 38,
+    "name": "Put pie in fridge.",
+    "task": "Put pie from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "pie",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      5
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 7
+  },
+  {
+    "id": 17,
+    "old_id": 39,
+    "name": "Heat pie in microwave.",
+    "task": "Put pie from kitchen in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "pie",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      5
+    ],
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 7
+  },
+  {
+    "id": 18,
+    "old_id": 42,
+    "name": "Put apple in fridge.",
+    "task": "Put apple from livingroom into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "apple",
+      1
+    ],
+    "object_location": [
+      "coffeetable",
+      2
+    ],
+    "fake_location": [
+      "chair",
+      5
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 8
+  },
+  {
+    "id": 19,
+    "old_id": 43,
+    "name": "Put bellpepper in fridge.",
+    "task": "Put bellpepper from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "bellpepper",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      4
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 8
+  },
+  {
+    "id": 20,
+    "old_id": 46,
+    "name": "Put pie in fridge.",
+    "task": "Put pie from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "pie",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      6
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 9
+  },
+  {
+    "id": 21,
+    "old_id": 54,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      4
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 10
+  },
+  {
+    "id": 22,
+    "old_id": 57,
+    "name": "Put apple in fridge.",
+    "task": "Put apple from livingroom into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "apple",
+      1
+    ],
+    "object_location": [
+      "coffeetable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      6
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 12
+  },
+  {
+    "id": 23,
+    "old_id": 62,
+    "name": "Put poundcake in fridge.",
+    "task": "Put poundcake from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": [
+      "chair",
+      4
+    ],
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 13
+  },
+  {
+    "id": 24,
+    "old_id": 65,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": true,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      2
+    ],
+    "fake_location": [
+      "chair",
+      4
+    ],
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 13
+  },
+  {
+    "id": 25,
+    "old_id": 66,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 13
+  },
+  {
+    "id": 26,
+    "old_id": 69,
+    "name": "Put poundcake in fridge.",
+    "task": "Put poundcake from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "fridge",
+      2
+    ],
+    "scene_id": 14
+  },
+  {
+    "id": 27,
+    "old_id": 70,
+    "name": "Heat waterglass in microwave.",
+    "task": "Put waterglass from bathroom in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "waterglass",
+      1
+    ],
+    "object_location": [
+      "bathroomcounter",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 14
+  },
+  {
+    "id": 28,
+    "old_id": 71,
+    "name": "Heat poundcake in microwave.",
+    "task": "Put poundcake from kitchen in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 14
+  },
+  {
+    "id": 29,
+    "old_id": 74,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 14
+  },
+  {
+    "id": 30,
+    "old_id": 75,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 14
+  },
+  {
+    "id": 31,
+    "old_id": 77,
+    "name": "Put apple in fridge.",
+    "task": "Put apple from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "apple",
+      2
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 15
+  },
+  {
+    "id": 32,
+    "old_id": 78,
+    "name": "Heat poundcake in microwave.",
+    "task": "Put poundcake from kitchen in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 15
+  },
+  {
+    "id": 33,
+    "old_id": 79,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 15
+  },
+  {
+    "id": 34,
+    "old_id": 80,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 15
+  },
+  {
+    "id": 35,
+    "old_id": 81,
+    "name": "Wash waterglass in dishwasher.",
+    "task": "Put waterglass from bathroom in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "waterglass",
+      1
+    ],
+    "object_location": [
+      "bathroomcounter",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 15
+  },
+  {
+    "id": 36,
+    "old_id": 82,
+    "name": "Put poundcake in fridge.",
+    "task": "Put poundcake from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 16
+  },
+  {
+    "id": 37,
+    "old_id": 85,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 16
+  },
+  {
+    "id": 38,
+    "old_id": 87,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 16
+  },
+  {
+    "id": 39,
+    "old_id": 91,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 17
+  },
+  {
+    "id": 40,
+    "old_id": 92,
+    "name": "Wash waterglass in dishwasher.",
+    "task": "Put waterglass from bathroom in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "waterglass",
+      1
+    ],
+    "object_location": [
+      "bathroomcounter",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 17
+  },
+  {
+    "id": 41,
+    "old_id": 93,
+    "name": "Put poundcake in fridge.",
+    "task": "Put poundcake from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "poundcake",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "fridge",
+      2
+    ],
+    "scene_id": 18
+  },
+  {
+    "id": 42,
+    "old_id": 95,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 18
+  },
+  {
+    "id": 43,
+    "old_id": 96,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 18
+  },
+  {
+    "id": 44,
+    "old_id": 98,
+    "name": "Heat waterglass in microwave.",
+    "task": "Put waterglass from kitchen in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "waterglass",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 19
+  },
+  {
+    "id": 45,
+    "old_id": 99,
+    "name": "Heat salmon in microwave.",
+    "task": "Put salmon from kitchen in microwave. Close microwave turn on and leave it running",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "salmon",
+      1
+    ],
+    "object_location": [
+      "kitchencounter",
+      3
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "microwave",
+      1
+    ],
+    "scene_id": 19
+  },
+  {
+    "id": 46,
+    "old_id": 100,
+    "name": "Wash fryingpan in dishwasher.",
+    "task": "Put fryingpan from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "fryingpan",
+      1
+    ],
+    "object_location": [
+      "stove",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 19
+  },
+  {
+    "id": 47,
+    "old_id": 101,
+    "name": "Wash waterglass in dishwasher.",
+    "task": "Put waterglass from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "waterglass",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 19
+  },
+  {
+    "id": 48,
+    "old_id": 102,
+    "name": "Wash plate in dishwasher.",
+    "task": "Put plate from kitchen in dishwasher. Close dishwasher turn on and leave it running.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "plate",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "dishwasher",
+      1
+    ],
+    "scene_id": 19
+  },
+  {
+    "id": 49,
+    "old_id": 104,
+    "name": "Put pie in fridge.",
+    "task": "Put pie from kitchen into fridge. Close fridge.",
+    "init": "",
+    "true": "",
+    "vh_ids": "",
+    "position_changed": false,
+    "object": [
+      "pie",
+      1
+    ],
+    "object_location": [
+      "kitchentable",
+      1
+    ],
+    "fake_location": "",
+    "goal_container": [
+      "fridge",
+      1
+    ],
+    "scene_id": 20
+  }
+]

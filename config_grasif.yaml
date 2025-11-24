@@ -1,0 +1,20 @@
+LLM:
+  open_router_key: ${OPEN_ROUTER_KEY} # Or actual key
+  model_name: meta-llama/llama-3.3-70b-instruct
+  short_name: llama3.3_70b # Used for results file name
+  router_config: 
+    order: ["Lambda", "DeepInfra", "Kluster", "InferenceNet"]
+    require_parameters: True 
+    quantizations: ["bf16"]
+  llmpp_url: http://localhost:8091 # Example: http://localhost:8091
+
+methods: 
+  names: [LookPlanGraph] # Possible options: LLMasP LLM+P SayPlan SayPlanLite ReAct LookPlanGraph. LLLasP and LLM+P require running docker container.
+  mode: null   # Possible options: 'json', 'no_corrections', 'json_links', 'full_graph', 'no_memory' or null
+
+dataset:
+  subdatasets: [SayPlanOffice] # Possible options: SayPlanOffice VirtualHome Behaviour1k
+
+run:
+  start_from_id: null
+  end_id: null

@@ -1,0 +1,9 @@
+
+methods: [LookPlanGraph] # Possible options: LLMasP LLM+P SayPlan SayPlanLite ReAct LookPlanGraph.] 
+
+models: [llama3.3_70b] # gpt4o, llama3.3_70b, llama3.2_90b, gemma3_12b
+
+benchmark: grasif
+domains: [office29] # office29, behaviour177, virtualhome317
+
+ablations: [null, json, no_corrections, no_memory]

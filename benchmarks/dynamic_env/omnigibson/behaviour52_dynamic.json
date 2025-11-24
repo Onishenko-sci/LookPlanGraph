@@ -1,0 +1,547 @@
+[
+    {
+        "id": 1,
+        "name": "assembling_gift_baskets-0",
+        "task": "Place one candle, one butter cookie, one piece of Swiss cheese, and one bow into each of the four baskets, ensuring each basket contains one of each item type.",
+        "object": "candle-1",
+        "fake_place": "floor-1",
+        "images": {
+            "floor_1": "./images/assembling_gift_baskets-0/floor_1.png",
+            "table_2": "./images/assembling_gift_baskets-0/table_2.png",
+            "table_1": "./images/assembling_gift_baskets-0/table_1.png"
+        }
+    },
+    {
+        "id": 2,
+        "name": "attach_a_camera_to_a_tripod-0",
+        "task": "Put camera on tripod.",
+        "object": "digital_camera-1",
+        "fake_place": "bed-1 in bedroom-1",
+        "images": {
+            "floor_1": "./images/attach_a_camera_to_a_tripod-0/floor_1.png"
+        }
+    },
+    {
+        "id": 3,
+        "name": "bag_groceries-0",
+        "task": "Put the apple and egg in the first sack. Then, place the food and bottle in the second sack.",
+        "object": "sack-2",
+        "fake_place": "floor-1",
+        "images": {
+            "checkout_1": "./images/bag_groceries-0/checkout_1.png"
+        }
+    },
+    {
+        "id": 4,
+        "name": "boxing_books_up_for_storage-0",
+        "task": "Pack all books in carton.",
+        "object": "book-1",
+        "fake_place": "shelf-1",
+        "images": {
+            "floor_1": "./images/boxing_books_up_for_storage-0/floor_1.png",
+            "shelf_1": "./images/boxing_books_up_for_storage-0/shelf_1.png"
+        }
+    },
+    {
+        "id": 5,
+        "name": "bringing_glass_to_recycling-0",
+        "task": "Trow glass into recycling bin.",
+        "object": "water_glass-1",
+        "fake_place": "table-1 in kitchen-1",
+        "images": {
+            "floor_2": "./images/bringing_glass_to_recycling-0/floor_2.png",
+            "floor_1": "./images/bringing_glass_to_recycling-0/floor_1.png"
+        }
+    },
+    {
+        "id": 6,
+        "name": "bringing_in_wood-0",
+        "task": "Bring all plywoods on floor in the kitchen.",
+        "object": "plywood-3",
+        "fake_place": "table-1 in living_room-1",
+        "images": {
+            "floor_1": "./images/bringing_in_wood-0/floor_1.png"
+        }
+    },
+    {
+        "id": 7,
+        "name": "bringing_water-0",
+        "task": "Move bottles from the garden into kitchen cabinet. Close cabinet.",
+        "object": "water_bottle-1",
+        "fake_place": "lawn-1",
+        "images": {
+            "floor_2": "./images/bringing_water-0/floor_2.png"
+        }
+    },
+    {
+        "id": 8,
+        "name": "buy_a_belt-0",
+        "task": "Place the belt and the money on the checkout to purchase the belt.",
+        "object": "belt-1",
+        "fake_place": "checkout-1",
+        "images": {
+            "checkout_1": "./images/buy_a_belt-0/checkout_1.png",
+            "floor_1": "./images/buy_a_belt-0/floor_1.png"
+        }
+    },
+    {
+        "id": 9,
+        "name": "buy_a_keg-0",
+        "task": "Place the beer and the credit card on the checkout counter.",
+        "object": "beer_barrel-1",
+        "fake_place": "floor-1",
+        "images": {
+            "shopping_cart_1": "./images/buy_a_keg-0/shopping_cart_1.png"
+        }
+    },
+    {
+        "id": 10,
+        "name": "buy_alcohol-0",
+        "task": "Bring all alcohol drinks and money to checkout.",
+        "object": "bottle_of_vodka-1",
+        "fake_place": "shelf-2 in grocery_store-1",
+        "images": {
+            "shelf_1": "./images/buy_alcohol-0/shelf_1.png",
+            "shopping_cart_1": "./images/buy_alcohol-0/shopping_cart_1.png"
+        }
+    },
+    {
+        "id": 11,
+        "name": "buy_boxes_for_packing-0",
+        "task": "Place the cartons on the checkout counter. Ensure the money is also placed on the checkout to make the payment.",
+        "object": "carton-1",
+        "fake_place": "shelf-1 in grocery_store-1",
+        "images": {
+            "floor_1": "./images/buy_boxes_for_packing-0/floor_1.png",
+            "shopping_cart_1": "./images/buy_boxes_for_packing-0/shopping_cart_1.png"
+        }
+    },
+    {
+        "id": 12,
+        "name": "buy_dog_food-0",
+        "task": "At the checkout, put the can of dog food and the money on the counter to complete the purchase.",
+        "object": "can_of_dog_food-1",
+        "fake_place": "floor-1",
+        "images": {
+            "shelf_1": "./images/buy_dog_food-0/shelf_1.png",
+            "shopping_cart_1": "./images/buy_dog_food-0/shopping_cart_1.png"
+        }
+    },
+    {
+        "id": 13,
+        "name": "buy_eggs-0",
+        "task": "Bring tray with eggs to the counter. Place money on the counter.",
+        "object": "money-1",
+        "fake_place": "shopping_cart-2 in grocery_store-1",
+        "images": {
+            "shelf_1": "./images/buy_eggs-0/shelf_1.png",
+            "shopping_cart_1": "./images/buy_eggs-0/shopping_cart_1.png"
+        }
+    },
+    {
+        "id": 14,
+        "name": "buying_office_supplies-0",
+        "task": "Bring office supplies on the checkout.",
+        "object": "tape-1",
+        "fake_place": "floor-1",
+        "images": {
+            "shelf_1": "./images/buying_office_supplies-0/shelf_1.png",
+            "checkout_1": "./images/buying_office_supplies-0/checkout_1.png"
+        }
+    },
+    {
+        "id": 15,
+        "name": "clean_up_after_a_dinner_party-0",
+        "task": "Open the cabinet in the kitchen. Take the containers from the cabinet and place all hamburgers inside one container and all burritos inside the other. Ensure the tupperware are closed. Then, place both closed tupperware and the wine bottle inside the refrigerator. Finally, leave the cabinet open.",
+        "object": "hamburger-1",
+        "fake_place": "small_table-1 in dining_room-1",
+        "images": {
+            "cabinet_1": "./images/clean_up_after_a_dinner_party-0/cabinet_1.png",
+            "breakfast_table_1": "./images/clean_up_after_a_dinner_party-0/breakfast_table_1.png"
+        }
+    },
+    {
+        "id": 16,
+        "name": "clean_up_broken_glass-0",
+        "task": "Put broken glass into bin.",
+        "object": "broken_glass-1",
+        "fake_place": "table-1 in kitchen-1",
+        "images": {
+            "floor_1": "./images/clean_up_broken_glass-0/floor_1.png"
+        }
+    },
+    {
+        "id": 17,
+        "name": "collecting_aluminum_cans-0",
+        "task": "Place all soda cans inside the bucket.",
+        "object": "can_of_soda-1",
+        "fake_place": "shelf-1 in bedroom-1",
+        "images": {
+            "bed_1": "./images/collecting_aluminum_cans-0/bed_1.png",
+            "floor_1": "./images/collecting_aluminum_cans-0/floor_1.png"
+        }
+    },
+    {
+        "id": 18,
+        "name": "collecting_childrens_toys-0",
+        "task": "Put all toys on shelf.",
+        "object": "teddy-1",
+        "fake_place": "table-2 in living_room-1",
+        "images": {
+            "coffee_table_1": "./images/collecting_childrens_toys-0/coffee_table_1.png",
+            "floor_1": "./images/collecting_childrens_toys-0/floor_1.png"
+        }
+    },
+    {
+        "id": 19,
+        "name": "collecting_dishes_from_around_house-0",
+        "task": "Place all dishes in the kitchen sink.",
+        "object": "mug-2",
+        "fake_place": "coffee_table-2 in living_room-1",
+        "images": {
+            "coffee_table_1": "./images/collecting_dishes_from_around_house-0/coffee_table_1.png",
+            "console_table_1": "./images/collecting_dishes_from_around_house-0/console_table_1.png"
+        }
+    },
+    {
+        "id": 20,
+        "name": "collecting_wood-0",
+        "task": "Bring all woods on floor in living room.",
+        "object": "log-1",
+        "fake_place": "chair-1 in garden-1",
+        "images": {
+            "floor_1": "./images/collecting_wood-0/floor_1.png"
+        }
+    },
+    {
+        "id": 21,
+        "name": "composting_waste-0",
+        "task": "Put fruits in compost bin.",
+        "object": "apple-1",
+        "fake_place": "table-1 in kitchen-1",
+        "images": {
+            "countertop_1": "./images/composting_waste-0/countertop_1.png"
+        }
+    },
+    {
+        "id": 22,
+        "name": "dispose_of_a_pizza_box-0",
+        "task": "Pizza is spoiled. Get rid of it and box.",
+        "object": "pizza-1",
+        "fake_place": "table-1 in kitchen-1",
+        "images": {
+            "electric_refrigerator_1": "./images/dispose_of_a_pizza_box-0/electric_refrigerator_1.png",
+            "floor_1": "./images/dispose_of_a_pizza_box-0/floor_1.png"
+        }
+    },
+    {
+        "id": 23,
+        "name": "dispose_of_batteries-0",
+        "task": "Dispose of batteries.",
+        "object": "battery-1",
+        "fake_place": "floor-1",
+        "images": {
+            "cabinet_1": "./images/dispose_of_batteries-0/cabinet_1.png",
+            "floor_1": "./images/dispose_of_batteries-0/floor_1.png"
+        }
+    },
+    {
+        "id": 24,
+        "name": "distributing_groceries_at_food_bank-0",
+        "task": "Pack all boxes. Every box should contain one pasta, milk, juise and canned food. Extra products stay in shelf.",
+        "object": "canned_food-1",
+        "fake_place": "floor-1",
+        "images": {
+            "shelf_1": "./images/distributing_groceries_at_food_bank-0/shelf_1.png",
+            "floor_1": "./images/distributing_groceries_at_food_bank-0/floor_1.png"
+        }
+    },
+    {
+        "id": 25,
+        "name": "donating_toys-0",
+        "task": "Put toys inside box.",
+        "object": "teddy-1",
+        "fake_place": "chair-1 in storage_room-1",
+        "images": {
+            "floor_1": "./images/donating_toys-0/floor_1.png"
+        }
+    },
+    {
+        "id": 26,
+        "name": "fold_a_tortilla-0",
+        "task": "Place tortillas on plate.",
+        "object": "tortilla-1",
+        "fake_place": "table-1 in kitchen-1",
+        "images": {
+            "countertop_1": "./images/fold_a_tortilla-0/countertop_1.png"
+        }
+    },
+    {
+        "id": 27,
+        "name": "installing_a_fax_machine-0",
+        "task": "Pick up the fax machine from the floor and place it on top of the table in the private office. Then, turn the facsimile on.",
+        "object": "facsimile-1",
+        "fake_place": "floor-2 in private_office-1",
+        "images": {
+            "floor_1": "./images/installing_a_fax_machine-0/floor_1.png"
+        }
+    },
+    {
+        "id": 28,
+        "name": "installing_a_printer-0",
+        "task": "Move the printer from the floor to the table. Once placed on the table, ensure the printer is turned on.",
+        "object": "printer-1",
+        "fake_place": "cover-1 in private_office-1",
+        "images": {
+            "floor_1": "./images/installing_a_printer-0/floor_1.png"
+        }
+    },
+    {
+        "id": 29,
+        "name": "installing_alarms-0",
+        "task": "Ensure both alarms on the table in the living room are turned on.",
+        "object": "alarm-1",
+        "fake_place": "table-3 in living_room-1",
+        "images": {
+            "table_2": "./images/installing_alarms-0/table_2.png"
+        }
+    },
+    {
+        "id": 30,
+        "name": "make_a_car_emergency_kit-0",
+        "task": "Prepare emergency backpack.",
+        "object": "backpack-1",
+        "fake_place": "floor-1",
+        "images": {
+            "coffee_table_1": "./images/make_a_car_emergency_kit-0/coffee_table_1.png"
+        }
+    },
+    {
+        "id": 31,
+        "name": "make_dinosaur_goody_bags-0",
+        "task": "Prepare goody bags.",
+        "object": "teddy-1",
+        "fake_place": "floor-1",
+        "images": {
+            "countertop_1": "./images/make_dinosaur_goody_bags-0/countertop_1.png"
+        }
+    },
+    {
+        "id": 32,
+        "name": "make_gift_bags_for_baby_showers-0",
+        "task": "Your goal is to prepare three gift bags for a baby shower.",
+        "object": "sack-1",
+        "fake_place": "shelf-1",
+        "images": {
+            "shelf_1": "./images/make_gift_bags_for_baby_showers-0/shelf_1.png",
+            "cabinet_1": "./images/make_gift_bags_for_baby_showers-0/cabinet_1.png"
+        }
+    },
+    {
+        "id": 33,
+        "name": "make_rose_centerpieces-0",
+        "task": "Put roses in a vase.",
+        "object": "vase-1",
+        "fake_place": "floor-1",
+        "images": {
+            "coffee_table_1": "./images/make_rose_centerpieces-0/coffee_table_1.png"
+        }
+    },
+    {
+        "id": 34,
+        "name": "make_the_ultimate_spa_basket-0",
+        "task": "Make spa basket.",
+        "object": "wicker_basket-1",
+        "fake_place": "floor-1",
+        "images": {
+            "console_table_1": "./images/make_the_ultimate_spa_basket-0/console_table_1.png"
+        }
+    },
+    {
+        "id": 35,
+        "name": "moving_boxes_to_storage-0",
+        "task": "Take the boxes away for storage.",
+        "object": "carton-1",
+        "fake_place": "shelf-1",
+        "images": {
+            "floor_1": "./images/moving_boxes_to_storage-0/floor_1.png"
+        }
+    },
+    {
+        "id": 36,
+        "name": "moving_stuff_to_storage-0",
+        "task": "Put sport inventory in first carton and other into second. Put boxes on floor in storage room.",
+        "object": "ice_skate-1",
+        "fake_place": "floor-1",
+        "images": {
+            "floor_1": "./images/moving_stuff_to_storage-0/floor_1.png",
+            "shelf_1": "./images/moving_stuff_to_storage-0/shelf_1.png"
+        }
+    },
+    {
+        "id": 37,
+        "name": "organizing_boxes_in_garage-0",
+        "task": "Put bowling balls in first carton. Place cooking staff in second carton.",
+        "object": "saucepan-1",
+        "fake_place": "floor-1",
+        "images": {
+            "shelf_1": "./images/organizing_boxes_in_garage-0/shelf_1.png",
+            "floor_1": "./images/organizing_boxes_in_garage-0/floor_1.png"
+        }
+    },
+    {
+        "id": 38,
+        "name": "outfit_a_basic_toolbox-0",
+        "task": "Put instruments in toolbox.",
+        "object": "drill-1",
+        "fake_place": "shelf-1 in empty_room-1",
+        "images": {
+            "floor_1": "./images/outfit_a_basic_toolbox-0/floor_1.png"
+        }
+    },
+    {
+        "id": 39,
+        "name": "pack_a_pencil_case-0",
+        "task": "Your task is to open the pencil box and place the pen, pencil, eraser, and shears inside it, then close the pencil box.",
+        "object": "pencil-1",
+        "fake_place": "chair-1 in childs_room-1",
+        "images": {
+            "desk_1": "./images/pack_a_pencil_case-0/desk_1.png"
+        }
+    },
+    {
+        "id": 40,
+        "name": "pack_your_gym_bag-0",
+        "task": "Pack gym bag.",
+        "object": "sock-1",
+        "fake_place": "coffee_table-1",
+        "images": {
+            "floor_1": "./images/pack_your_gym_bag-0/floor_1.png",
+            "coffee_table_1": "./images/pack_your_gym_bag-0/coffee_table_1.png"
+        }
+    },
+    {
+        "id": 41,
+        "name": "packing_bags_or_suitcase-0",
+        "task": "Pack backpack.",
+        "object": "hardback-1",
+        "fake_place": "floor-1",
+        "images": {
+            "bed_1": "./images/packing_bags_or_suitcase-0/bed_1.png",
+            "floor_1": "./images/packing_bags_or_suitcase-0/floor_1.png"
+        }
+    },
+    {
+        "id": 42,
+        "name": "packing_car_for_trip-0",
+        "task": "Load items in first bag. Then load the car.",
+        "object": "laptop-1",
+        "fake_place": "driveway-1",
+        "images": {
+            "driveway_1": "./images/packing_car_for_trip-0/driveway_1.png"
+        }
+    },
+    {
+        "id": 43,
+        "name": "packing_documents_into_car-0",
+        "task": "Pack documents in car.",
+        "object": "legal_document-1",
+        "fake_place": "floor-1",
+        "images": {
+            "driveway_1": "./images/packing_documents_into_car-0/driveway_1.png"
+        }
+    },
+    {
+        "id": 44,
+        "name": "place_houseplants_around_your_home-0",
+        "task": "Move the houseplants to the dining room, placing the pots on the table and the cactuses in the corner on the floor.",
+        "object": "cactus-1",
+        "fake_place": "chair-1 in garden-1",
+        "images": {
+            "floor_2": "./images/place_houseplants_around_your_home-0/floor_2.png"
+        }
+    },
+    {
+        "id": 45,
+        "name": "planting_plants-0",
+        "task": "Pot plants from lawn into pots. Cactus should be in firts pot.",
+        "object": "pottable_daffodil-1",
+        "fake_place": "driveway-1",
+        "images": {
+            "lawn_1": "./images/planting_plants-0/lawn_1.png",
+            "driveway_1": "./images/planting_plants-0/driveway_1.png"
+        }
+    },
+    {
+        "id": 46,
+        "name": "prepare_an_emergency_school_kit-0",
+        "task": "Pack backpack.",
+        "object": "backpack-1",
+        "fake_place": "chair-1 in corridor-1",
+        "images": {
+            "floor_1": "./images/prepare_an_emergency_school_kit-0/floor_1.png"
+        }
+    },
+    {
+        "id": 47,
+        "name": "put_together_a_scrapping_tool_kit-0",
+        "task": "Put instruments in toolbox.",
+        "object": "hammer-1",
+        "fake_place": "shelf-1 in garage-1",
+        "images": {
+            "floor_1": "./images/put_together_a_scrapping_tool_kit-0/floor_1.png"
+        }
+    },
+    {
+        "id": 48,
+        "name": "put_togethera_basic_pruning_kit-0",
+        "task": "Put instruments in toolbox.",
+        "object": "toolbox-1",
+        "fake_place": "shelf-1 in garage-1",
+        "images": {
+            "floor_1": "./images/put_togethera_basic_pruning_kit-0/floor_1.png"
+        }
+    },
+    {
+        "id": 49,
+        "name": "putting_away_cleaning_supplies-0",
+        "task": "Put cleaning supplies in cabinet.",
+        "object": "glove-1",
+        "fake_place": "floor-1",
+        "images": {
+            "floor_1": "./images/putting_away_cleaning_supplies-0/floor_1.png"
+        }
+    },
+    {
+        "id": 50,
+        "name": "putting_dishes_away_after_cleaning-0",
+        "task": "Move all plates from the countertops into the cabinet.",
+        "object": "plate-1",
+        "fake_place": "counter-1 in kitchen-1",
+        "images": {
+            "countertop_1": "./images/putting_dishes_away_after_cleaning-0/countertop_1.png",
+            "countertop_2": "./images/putting_dishes_away_after_cleaning-0/countertop_2.png"
+        }
+    },
+    {
+        "id": 51,
+        "name": "putting_leftovers_away-0",
+        "task": "Put food in refrigerator.",
+        "object": "box_of_lasagna-3",
+        "fake_place": "floor-1",
+        "images": {
+            "countertop_1": "./images/putting_leftovers_away-0/countertop_1.png"
+        }
+    },
+    {
+        "id": 52,
+        "name": "raking_leaves-0",
+        "task": "Collect leafs in sack.",
+        "object": "entire_leaf-1",
+        "fake_place": "driveway-1",
+        "images": {
+            "driveway_1": "./images/raking_leaves-0/driveway_1.png",
+            "lawn_1": "./images/raking_leaves-0/lawn_1.png"
+        }
+    }
+]
